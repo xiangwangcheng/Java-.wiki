@@ -1,0 +1,1 @@
+A cannot be cast to A
