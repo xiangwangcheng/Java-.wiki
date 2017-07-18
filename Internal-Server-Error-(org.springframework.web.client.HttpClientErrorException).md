@@ -1,3 +1,5 @@
+bootstrap.yaml中配置的配置项有问题。
+
 {
     "timestamp": "2017-07-18 12:00:59",
     "status": 500,
